@@ -1,0 +1,11 @@
+
+pid  pid_rel     reltyp
+---  -------  ---------
+  1        2  Helsyskon
+  1        7  Barn
+  3        9  Father
+  3       10  Mother
+  4        9  Father
+  4       10  Mother
+  5        6  Helsyskon
+

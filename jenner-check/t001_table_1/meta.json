@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_table_1",
+  "source_file": "scripts/3. Misc/table_1.sas",
+  "source_blob_sha": "e6d4d76e9b33783028de2fcb22f007659bbc00c1",
+  "source_commit": "af48db8a0d7075b736cb9d8a466a480bedeb7f86",
+  "notes": "Adapted SECTION 2 (not-persistent-at-3yr branch) of the Table-1 demographic summary: quartile flags via CASE WHEN vs MEDIAN(), then CAT/ROUND publication formatting. Mock DF_1_3 (20 rows) inline via DATALINES. Split the original's single reused TABLE_1_0 into three distinctly-named steps (TABLE_1_0A/B/C) to work around a Jenner PROC SQL self-referencing-CTAS bug found while adapting this script (see this PR's compat notes; regression test filed separately upstream)."
+}

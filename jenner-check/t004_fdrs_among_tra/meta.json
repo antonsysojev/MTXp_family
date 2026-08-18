@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_fdrs_among_tra",
+  "source_file": "scripts/3. Misc/fdrs_among_TRA.sas",
+  "source_blob_sha": "0bd4ed9f8e984fb5086e179b4e701fdbf7d6e034",
+  "source_commit": "af48db8a0d7075b736cb9d8a466a480bedeb7f86",
+  "notes": "Adapted the full pedigree-construction pipeline: three OUTER UNION CORR blocks (siblings, children, parents) build a long relative table, filtered to first-degree relatives within the study cohort. Mock SRQ_5/SIBLINGS/CHILDREN/PARENTS inline via DATALINES, sized so all three relationship branches produce output."
+}

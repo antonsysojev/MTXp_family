@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_gc_use",
+  "source_file": "scripts/3. Misc/gc_use.sas",
+  "source_blob_sha": "a60c086081cacf9c446fc4f5c626e5a0d8ec9281",
+  "source_commit": "af48db8a0d7075b736cb9d8a466a480bedeb7f86",
+  "notes": "Adapted the baseline-glucocorticoid-use pipeline: first-MTX-date lookup, join to baseline prescriptions, flag cortisone use, then PROC FREQ TABLE gc_at_baseline BY p1yr. Mock COHORT + SRQ_TERAPI (14 rx rows) inline via DATALINES. Renamed the self-referencing DF_1/DF_3 CTAS chains to distinct step names (see t001 note on the Jenner CTAS bug)."
+}

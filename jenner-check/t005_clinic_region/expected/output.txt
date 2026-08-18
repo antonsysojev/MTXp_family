@@ -1,0 +1,6 @@
+
+p1yr_conc  tillhor_conc  lan_conc  region_conc  pid  pid_rel  persist_1yr  rel_persist_1yr  persist_3yr  rel_persist_3yr     tillhor           lan  region  tillhor_rel       lan_rel  region_rel
+---------  ------------  --------  -----------  ---  -------  -----------  ---------------  -----------  ---------------  ----------  ------------  ------  -----------  ------------  ----------
+        1             1         1            1    1        2            1                1            0                1  Karolinska  Stockholm     Ost     Karolinska   Stockholm     Ost
+        1             1         1            1    7        8            0                0            1                0  Umea        Vasterbotten  Norr    Umea         Vasterbotten  Norr
+

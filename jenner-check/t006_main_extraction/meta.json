@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_main_extraction",
+  "source_file": "scripts/1. Data Extraction/main_extraction.sas",
+  "source_blob_sha": "88ff1a4527d193bc57c4b599141cd068e202b3bf",
+  "source_commit": "af48db8a0d7075b736cb9d8a466a480bedeb7f86",
+  "notes": "Adapted STEP 1-4 of the core cohort-extraction pipeline: drop duplicated pid, keep RA-coded patients, restrict inclusion year 1999-2019, keep early-RA only. Mock SRQ_basdata (11 rows, one of each excluded case) inline via DATALINES."
+}

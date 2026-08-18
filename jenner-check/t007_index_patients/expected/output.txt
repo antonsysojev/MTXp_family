@@ -1,0 +1,6 @@
+
+pid  p1yr     kon  age_at_mtx_start  dis_deb_year
+---  ----  ------  ----------------  ------------
+  1     1  Kvinna                45          2009
+  6     1  Kvinna                38          2013
+
