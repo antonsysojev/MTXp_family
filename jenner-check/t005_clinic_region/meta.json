@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_clinic_region",
+  "source_file": "scripts/3. Misc/clinic_region.sas",
+  "source_blob_sha": "1bc8b0685b1da575f8af4f71704f21e8cb150147",
+  "source_commit": "af48db8a0d7075b736cb9d8a466a480bedeb7f86",
+  "notes": "Adapted the clinic/region self-join concordance analysis: SRQ_BASDATA joined twice (once per pair member) to compare tillhor/lan/region, then filtered to pairs concordant for both clinic and 1yr persistence. Mock COHORT (5 pairs) + SRQ_BASDATA inline via DATALINES."
+}

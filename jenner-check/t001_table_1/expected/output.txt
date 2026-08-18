@@ -1,0 +1,5 @@
+                                           Table 1: not persistent at 3 years
+
+ N   Female            SERO_POS  age_at_MTX_start  year_of_MTX_start  n_first_degree_rel
+10  2 (20%)  5 (50%), 2 missing  51 (8)            2011 (2010-2011)   2 (2-2)
+

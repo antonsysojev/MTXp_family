@@ -1,0 +1,9 @@
+
+diagnosgrupp1  diagnosgrupp2  pid  inclusion_date  tidig_ra  n_duplicates
+-------------  -------------  ---  --------------  --------  ------------
+RA                              2      2010-06-15         1             1
+RA                              5      2015-09-30         1             1
+RA                              8      2008-07-22         1             1
+RA                              9      2013-04-18         1             1
+RA                             10      2009-12-01         1             1
+

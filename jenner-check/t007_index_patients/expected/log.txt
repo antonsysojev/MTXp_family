@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA COHORT
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote COHORT (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SRQ_TERAPI
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote SRQ_TERAPI (9 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table INDEX_0A created.
+NOTE: Table INDEX_0B created.
+NOTE: Table INDEX_0C created.
+NOTE: Table INDEX_0 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table INDEX_1A created.
+NOTE: Table INDEX_1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=INDEX_1
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables

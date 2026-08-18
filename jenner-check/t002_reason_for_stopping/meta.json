@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reason_for_stopping",
+  "source_file": "scripts/3. Misc/reason_for_stopping.sas",
+  "source_blob_sha": "a60c086081cacf9c446fc4f5c626e5a0d8ec9281",
+  "source_commit": "af48db8a0d7075b736cb9d8a466a480bedeb7f86",
+  "notes": "Adapted the 1-year branch: patients not persistent at 1yr (p1yr=0) joined to their MTX therapy record for 'orsak' (reason for stopping), tallied with PROC FREQ. Mock COHORT (10 pts) + SRQ_TERAPI inline via DATALINES."
+}

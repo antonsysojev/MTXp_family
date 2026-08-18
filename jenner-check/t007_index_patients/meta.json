@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_index_patients",
+  "source_file": "scripts/1. Data Extraction/index_patients.sas",
+  "source_blob_sha": "cecc73108e0d0fdb9baf9c030a3e90975b10e8d8",
+  "source_commit": "af48db8a0d7075b736cb9d8a466a480bedeb7f86",
+  "notes": "Adapted STEP 0-1: find each pair member's first MTX date via GROUP BY/HAVING MIN, then keep only pairs where the index patient started MTX at least a year after their relative. Mock COHORT (5 pairs) + SRQ_TERAPI inline via DATALINES."
+}
